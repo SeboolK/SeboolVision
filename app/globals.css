@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #050816;
+  color: #f8fafc;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+body::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+  content: "";
+  inset: 0;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 82%);
+  pointer-events: none;
+  position: fixed;
+  z-index: -1;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.75);
+  color: white;
+}
+
+.glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.095), rgba(255, 255, 255, 0.045));
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.premium-border {
+  position: relative;
+}
+
+.premium-border::before {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.8), rgba(56, 189, 248, 0.75), rgba(52, 211, 153, 0.45));
+  border-radius: inherit;
+  content: "";
+  inset: -1px;
+  opacity: 0;
+  position: absolute;
+  transition: opacity 220ms ease;
+  z-index: -1;
+}
+
+.premium-border:hover::before {
+  opacity: 1;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #ffffff, #c4b5fd 42%, #7dd3fc 78%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.noise {
+  position: relative;
+}
+
+.noise::after {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.18) 0.5px, transparent 0.5px);
+  background-size: 14px 14px;
+  content: "";
+  inset: 0;
+  opacity: 0.08;
+  pointer-events: none;
+  position: absolute;
+}
+
+.testimonial-marquee {
+  overflow: hidden;
+  position: relative;
+}
+
+.testimonial-marquee::before,
+.testimonial-marquee::after {
+  content: "";
+  height: 100%;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 120px;
+  z-index: 2;
+}
+
+.testimonial-marquee::before {
+  background: linear-gradient(90deg, #070b18, transparent);
+  left: 0;
+}
+
+.testimonial-marquee::after {
+  background: linear-gradient(270deg, #070b18, transparent);
+  right: 0;
+}
+
+.testimonial-track {
+  animation: testimonialScroll 44s linear infinite;
+  display: flex;
+  gap: 1.25rem;
+  width: max-content;
+}
+
+.testimonial-marquee:hover .testimonial-track {
+  animation-play-state: paused;
+}
+
+@keyframes testimonialScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
