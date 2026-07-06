@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Clock3, Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
+import { ContactForm } from "@/components/ContactForm";
 import { Section } from "@/components/Section";
 import { faq } from "@/lib/content";
 import { siteConfig } from "@/lib/site";
@@ -68,7 +69,8 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <form className="glass rounded-[2rem] p-6 md:p-8">
+          <ContactForm />
+          <div className="hidden">
             <div className="mb-7 flex items-center gap-3">
               <span className="grid h-12 w-12 place-items-center rounded-2xl bg-sky-300 text-slate-950">
                 <MessageCircle className="h-5 w-5" />
@@ -126,7 +128,7 @@ export default function ContactPage() {
             <p className="mt-4 text-center text-xs leading-6 text-slate-500">
               Formularz jest gotowy wizualnie. Podpięcie wysyłki można dodać przez e-mail, CRM albo automatyzację.
             </p>
-          </form>
+          </div>
         </div>
       </section>
 
