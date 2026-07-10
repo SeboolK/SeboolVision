@@ -1,7 +1,7 @@
 export const siteConfig = {
   brandName: "Sebool Vision",
   logoPath: "/logo_SV.png",
-  siteUrl: "https://seboolvision.pl",
+  siteUrl: "https://seboolvision.com",
   email: "resebool007@gmail.com",
   phone: "+48 576602007",
   location: "Wspolpraca zdalna / cala Polska",

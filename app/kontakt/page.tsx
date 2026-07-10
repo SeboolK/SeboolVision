@@ -135,7 +135,7 @@ export default function ContactPage() {
       <section className="px-5 pb-12 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-5 md:grid-cols-3">
           {[
-            ["Odpowiedź", "Zwykle wracam z odpowiedzią w 24h.", Clock3],
+            ["Odpowiedź", "Wracam z odpowiedzią w 24h.", Clock3],
             ["Start", "Możemy zacząć od krótkiego calla albo mailowego briefu.", MessageCircle],
             ["Współpraca", "Pracuję transparentnie, etapami i z jasnymi decyzjami.", Send],
           ].map(([title, description, Icon]) => (

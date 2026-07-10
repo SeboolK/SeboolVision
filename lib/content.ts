@@ -230,7 +230,7 @@ export const faq = [
   {
     question: "Ile trwa stworzenie strony?",
     answer:
-      "Prosta strona zwykle zajmuje do tygodnia. Oczywiśćie zależy od wytycznych i pewnych wymagań.",
+      "Prosta strona zajmuje do tygodnia. Oczywiśćie zależy od wytycznych i pewnych wymagań.",
   },
   {
     question: "Czy pomagasz z tekstami i strukturą oferty?",
